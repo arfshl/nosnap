@@ -21,20 +21,19 @@ Pin-Priority: 1001
 
 Package: firefox
 Pin: release o=Ubuntu
-Pin-Priority: -1
+Pin-Priority: -10
 
 Package: thunderbird
 Pin: release o=Ubuntu
-Pin-Priority: -1
+Pin-Priority: -10
 
 Package: chromium-browser
 Pin: release o=Ubuntu
-Pin-Priority: -1
+Pin-Priority: -10
 
 Package: snapd
-Pin: release o=Ubuntu
-Pin-Priority: -1
-EOF
+Pin: release a=*
+Pin-Priority: -10
 
 echo "Installing flatpak"
 sudo apt install flatpak -y
